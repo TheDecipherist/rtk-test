@@ -11,7 +11,6 @@ Token optimizers intercept shell commands from AI coding agents (Claude Code, Cu
 ## Read the Findings
 
 - **[Technical findings](docs/rtk-findings.md)** — Full adversarial analysis: 24 RTK failure modes, 16-test head-to-head comparison against LeanCTX, statistical analysis, production impact scenarios
-- **[Plain English article](docs/reddit-article.md)** — What this means for developers using these tools day to day
 
 ## Quick Start
 
